@@ -2,7 +2,7 @@
 
 > ### <a name="EditorTool.EditorMode.Init"> 编辑模式/初始化 </a>
 > <p align="center">
-> <img src="[https://github.com/AIO-GAME/Unity.Asset.CLI/bolb/main/.github/RES/工具界面-编辑模式-初始化.png](https://github.com/AIO-GAME/Unity.Asset.CLI/blob/main/.github/RES/%E5%B7%A5%E5%85%B7%E7%95%8C%E9%9D%A2-%E7%BC%96%E8%BE%91%E6%A8%A1%E5%BC%8F-%E5%88%9D%E5%A7%8B%E5%8C%96.png)" />
+> <img src="https://github.com/AIO-GAME/Unity.Asset.CLI/blob/main/.github/RES/%E5%B7%A5%E5%85%B7%E7%95%8C%E9%9D%A2-%E7%BC%96%E8%BE%91%E6%A8%A1%E5%BC%8F-%E5%88%9D%E5%A7%8B%E5%8C%96.png" />
 > </p>
 
 > [!NOTE]
