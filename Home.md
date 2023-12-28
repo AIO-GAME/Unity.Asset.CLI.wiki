@@ -104,7 +104,7 @@ public async Task RemoteInitialize()
 
 | *Net Load Coroutine API*                                                                                                     | *Description* |
 | :--------------------------------------------------------------------------------------------------------------------------- | :------------ |
-| [`yield return AssetSystem.NetLoadBytesCO("location", (r)=>{})`](/../main/Runtime/Basics/AssetSystem.Net.cs#256)             | 加载资源      |
+| [`yield return AssetSystem.NetLoadBytesCO("location", (r)=>{})`](../../blob/main/Runtime/Basics/AssetSystem.Net.cs#256)             | 加载资源      |
 | [`yield return AssetSystem.NetLoadAssetBundleCO("location", (r)=>{})`](./NetLoad.md#aiouengineassetsystemnetloadassetbundle) | 加载AB包      |
 | [`yield return AssetSystem.NetLoadSpriteCO("location", (r)=>{})`](./NetLoad.md#aiouengineassetsystemnetloadsprite)           | 加载Sprite    |
 | [`yield return AssetSystem.NetLoadTextureCO("location", (r)=>{})`](./NetLoad.md#aiouengineassetsystemnetloadtexture)         | 加载Texture   |
