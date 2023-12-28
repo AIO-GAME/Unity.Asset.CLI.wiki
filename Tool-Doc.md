@@ -18,7 +18,7 @@
 
 >### <a name="EditorTool.EditorMode.Collect"> 编辑模式-收集器 </a>
 > <p align="center">
-> <img src="../RES/工具界面-编辑模式-收集器1.png" />
+> <img src="https://github.com/AIO-GAME/Unity.Asset.CLI/blob/main/.github/RES/%E5%B7%A5%E5%85%B7%E7%95%8C%E9%9D%A2-%E7%BC%96%E8%BE%91%E6%A8%A1%E5%BC%8F-%E6%94%B6%E9%9B%86%E5%99%A81.png" />
 > </p>
 
 > [!NOTE]
@@ -56,7 +56,7 @@
 
 > ### <a name="EditorTool.LookMode"> 查询模式 </a>
 > <p align="center">
-> <img src="../RES/工具界面-查看模式.png" />
+> <img src="https://github.com/AIO-GAME/Unity.Asset.CLI/blob/main/.github/RES/%E5%B7%A5%E5%85%B7%E7%95%8C%E9%9D%A2-%E6%9F%A5%E7%9C%8B%E6%A8%A1%E5%BC%8F.png" />
 > </p>
 
 > [!NOTE]
@@ -78,7 +78,7 @@
 
 > ### <a name="EditorTool.ConfigMode"> 配置模式 </a>
 > <p align="center">
-> <img src="../RES/工具界面-配置模式.png" />
+> <img src="https://github.com/AIO-GAME/Unity.Asset.CLI/blob/main/.github/RES/%E5%B7%A5%E5%85%B7%E7%95%8C%E9%9D%A2-%E9%85%8D%E7%BD%AE%E6%A8%A1%E5%BC%8F.png" />
 > </p>
 
 > [!NOTE]
@@ -106,7 +106,7 @@
 
 > ### <a name="EditorTool.BuildMode.Config"> 打包工具 </a>
 > <p align="center">
-> <img src="../RES/工具界面-打包工具-构建设置.png" />
+> <img src="https://github.com/AIO-GAME/Unity.Asset.CLI/blob/main/.github/RES/%E5%B7%A5%E5%85%B7%E7%95%8C%E9%9D%A2-%E6%89%93%E5%8C%85%E5%B7%A5%E5%85%B7-%E6%9E%84%E5%BB%BA%E8%AE%BE%E7%BD%AE.png" />
 > </p>
 
 > [!NOTE]
@@ -151,7 +151,7 @@
 
 >### <a name="EditorTool.BuildMode.FTP"> FTP 上传 </a>
 > <p align="center">
-> <img src="../RES/工具界面-打包工具-Google-Cloud上传配置.png" />
+> <img src="https://github.com/AIO-GAME/Unity.Asset.CLI/blob/main/.github/RES/%E5%B7%A5%E5%85%B7%E7%95%8C%E9%9D%A2-%E6%89%93%E5%8C%85%E5%B7%A5%E5%85%B7-Google-Cloud%E4%B8%8A%E4%BC%A0%E9%85%8D%E7%BD%AE.png" />
 > </p>
 
 > [!NOTE]
