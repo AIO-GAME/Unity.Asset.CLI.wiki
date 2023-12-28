@@ -2,7 +2,7 @@
 
 > ### <a name="EditorTool.EditorMode.Init"> 编辑模式/初始化 </a>
 > <p align="center">
-> <img src="../../AIO-GAME/Unity.Asset.CLI/main/.github/RES/工具界面-编辑模式-初始化.png" />
+> <img src="../../../AIO-GAME/Unity.Asset.CLI/main/.github/RES/工具界面-编辑模式-初始化.png" />
 > </p>
 
 > [!NOTE]
